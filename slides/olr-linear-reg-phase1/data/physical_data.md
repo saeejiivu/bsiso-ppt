@@ -2,7 +2,7 @@
 
 <div class="grid grid-cols-12 gap-8 items-center mt-6">
   <div class="col-span-7 flex justify-center">
-    <img src="/figures/data/dataset-stacks.svg" class="w-full max-w-[500px]" />
+    <img src="/olr-linear-reg-phase1/figures/data/dataset-stacks.svg" class="w-full max-w-[500px]" />
   </div>
   <div class="col-span-5 text-lg space-y-5">
     <div>

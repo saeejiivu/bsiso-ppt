@@ -2,7 +2,7 @@
 
 <div class="grid grid-cols-12 gap-8 items-center mt-5">
   <div class="col-span-7 flex justify-center">
-    <img src="/figures/ml_pipeline/lr-io.svg" class="w-full max-w-[510px]" />
+    <img src="/olr-linear-reg-phase1/figures/ml_pipeline/lr-io.svg" class="w-full max-w-[510px]" />
   </div>
   <div class="col-span-5 space-y-4">
     <div>

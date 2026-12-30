@@ -3,9 +3,11 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "dev": "slidev --open",
-    "build": "slidev build",
-    "export": "slidev export"
+    "dev": "slidev olr-linear-reg-phase1.md --open",
+    "build": "slidev build olr-linear-reg-phase1.md --out dist/olr-linear-reg-phase1",
+    "export": "slidev export olr-linear-reg-phase1.md",
+    "dev:phase2": "slidev olr-eof-phase2.md --open",
+    "export:phase2": "slidev export olr-eof-phase2.md"
   },
   "keywords": [],
   "author": "",

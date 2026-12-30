@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BSISO Presentations</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/fonts.css" />
+  <style>
+    :root {
+      --accent: #29abca;
+      --ink: #111111;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 4rem 1.5rem;
+      background: #ffffff;
+      color: var(--ink);
+      font-family: 'Computer Modern Serif', 'CMU Serif', Georgia, serif;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-weight: 400;
+      font-size: 2rem;
+      margin: 0 0 0.5rem;
+      letter-spacing: -0.015em;
+    }
+
+    p.subtitle {
+      color: var(--muted);
+      margin: 0 0 2.5rem;
+      font-size: 1.05rem;
+    }
+
+    ul.deck-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      border-top: 1px solid var(--border);
+    }
+
+    ul.deck-list li {
+      border-bottom: 1px solid var(--border);
+    }
+
+    ul.deck-list a {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 1.1rem 0.25rem;
+      text-decoration: none;
+      color: var(--ink);
+      transition: color 0.15s ease;
+    }
+
+    ul.deck-list a:hover {
+      color: var(--accent);
+    }
+
+    .deck-path {
+      font-family: 'Computer Modern Typewriter', ui-monospace, monospace;
+      font-size: 1rem;
+      color: var(--accent);
+    }
+
+    .deck-title {
+      color: var(--muted);
+      font-size: 0.95rem;
+      text-align: right;
+    }
+
+    @media (max-width: 560px) {
+      ul.deck-list a {
+        flex-direction: column;
+        gap: 0.25rem;
+      }
+      .deck-title {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>BSISO Presentations</h1>
+    <p class="subtitle">Slide decks for BSISO propagation regime prediction.</p>
+
+    <ul class="deck-list">
+      <li>
+        <a href="./olr-linear-reg-phase1/">
+          <span class="deck-path">/olr-linear-reg-phase1</span>
+          <span class="deck-title">Phase 1 — Logistic Regression (OLR)</span>
+        </a>
+      </li>
+      <li>
+        <a href="./olr-eof-phase2/">
+          <span class="deck-path">/olr-eof-phase2</span>
+          <span class="deck-title">Phase 2 — OLR EOF</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>

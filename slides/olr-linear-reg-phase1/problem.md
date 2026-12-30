@@ -5,5 +5,5 @@
 </p>
 
 <div class="flex justify-center mt-5">
-  <img src="/figures/bsiso/bsiso_two_events.png" class="max-h-[325px] w-auto rounded" />
+  <img src="/olr-linear-reg-phase1/figures/bsiso/bsiso_two_events.png" class="max-h-[325px] w-auto rounded" />
 </div>
