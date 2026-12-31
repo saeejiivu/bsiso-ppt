@@ -45,3 +45,7 @@
 .accent {
   color: var(--accent) !important;
 }
+
+#slidev-goto-dialog {
+  display: none !important;
+}
